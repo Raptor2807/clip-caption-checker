@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clip-caption-checker"
+version = "0.1.0"
+description = "Local tool to check if a caption is relevant to an image using CLIP similarity."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch",
+  "torchvision",
+  "sentence-transformers",
+  "pillow",
+]
+
+[project.scripts]
+clip-caption-check = "clip_caption_checker.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

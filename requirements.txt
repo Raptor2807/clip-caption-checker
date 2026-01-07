@@ -1,0 +1,4 @@
+torch
+torchvision
+sentence-transformers
+pillow
